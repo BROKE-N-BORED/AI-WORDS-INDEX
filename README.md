@@ -1,6 +1,6 @@
 # AI-WORDS-INDEX
 
-GitHub repo: BROKE-N-BORED/AI-WORDS-INDEX (name picked by Joshua 2026-12-19; repo to be created by him, then this folder's contents push as-is).
+GitHub repo: BROKE-N-BORED/AI-WORDS-INDEX (name picked by Joshua 2026-12-19; created by him and pushed the same day).
 
 # Powerful AI Words — Index
 
